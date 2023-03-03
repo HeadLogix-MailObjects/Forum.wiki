@@ -1,5 +1,5 @@
 ## Useful links
-* [URLs]()
+* [MailObjects URLs]()
 
 ## Web Services
 * [Specifications]()
