@@ -1,5 +1,5 @@
 ## Useful links
-* [MailObjects URLs]()
+* [MailObjects URLs](https://github.com/HeadLogix-MailObjects/Forum/wiki/MailObjectsURLs)
 
 ## Web Services
 * [Specifications]()
