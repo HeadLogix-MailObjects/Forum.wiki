@@ -103,6 +103,12 @@ Printed above the barcode and recipient info, Mail-ID is used to identify, searc
 - PMOD sacks require labels
 - Max weight 70 lbs
 
+| Type      | Max Linear Footage | Typical Piece Range (Max) | Key Use |
+|-----------|------------------|---------------------------|---------|
+| Tray 1FT  | 1 foot (approx.) | 350 – 500 pieces         | Used to finish out a presort level when a 2-foot tray isn't full. **Must not exceed 70 pounds** |
+| Tray 2FT  | 2 foot (approx.) | 700 – 1,000 pieces       | Must be used when there is enough mail to fill it to minimize the total tray count. **Must not exceed 70 pounds** |
+| Tray EMM  | 2 foot (approx.) | 700 – 1,000 pieces       | Used for **EMM (Extended Mail Machineable)** letters, which are taller than standard letters (e.g., up to 6-1/8 inches high). **Must not exceed 70 pounds** |
+
 ---
 
 ## 10. Presorting Checklist Review
