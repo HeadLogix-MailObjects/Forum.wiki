@@ -147,5 +147,5 @@ When a container reaches capacity, follow these steps to split:
 3. **Release** for physical dispatch.
 
 ---
-### Sample Screen Shot
+### Screen Shot Sample
 <img width="1050" height="662" alt="image" src="https://github.com/user-attachments/assets/4952c9a1-5c2f-45fa-8385-acf20a04c914" />
