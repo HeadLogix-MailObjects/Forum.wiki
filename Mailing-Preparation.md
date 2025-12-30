@@ -126,17 +126,18 @@ When a container reaches capacity, follow these steps to split:
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **LETTER** | ✅ Y | 5D | Optional | 150 | One less than full tray permitted |
 | **LETTER** | ✅ Y | AADC | Optional | 150 | One less than full tray permitted |
-| **LETTER** | ✅ Y | MIXED ADDC | **Required** | N/A | One less than full tray permitted |
+| **LETTER** | ✅ Y | MIXED AADC | **Required** | N/A | One less than full tray permitted |
 | **LETTER** | ❌ N | AADC ORIGIN | **Required** | N/A | One less than full tray permitted |
-| **LETTER** | ❌ N | AADC | **Required **| Full Tray | **NOT permitted** |
-| **LETTER** | ❌ N | MIXED AAADC | **Required **| N/A | One less than full tray permitted |
+| **LETTER** | ❌ N | AADC | **Required** | Full Tray | **NOT permitted** |
+| **LETTER** | ❌ N | MIXED AADC | **Required** | N/A | One less than full tray permitted |
 | **FLAT** | ✅ Y | 5D | Optional | 50 | One less than full tray permitted |
 | **FLAT** | ✅ Y | 3D | Optional | 50 | One less than full tray permitted |
 | **FLAT** | ✅ Y | ADC | Optional | 50 | One less than full tray permitted |
-| **FLAT** | ✅ Y | MIXED ADC | **Required **| N/A | One less than full tray permitted |
+| **FLAT** | ✅ Y | MIXED ADC | **Required** | N/A | One less than full tray permitted |
 | **FLAT** | ❌ N | 5D | Optional | 50 | **NOT permitted** |
 | **FLAT** | ❌ N | 3D | Optional | 50 | **NOT permitted** |
-| **FLAT** | ❌ N | ADC | Optional | 50 | One less than full tray permitted |
+| **FLAT** | ❌ N | ADC | Optional | 50 | **NOT permitted** |
+| **FLAT** | ❌ N | MIXED ADC | **Required** | N/A | One less than full tray permitted |
 
 </details>
 
