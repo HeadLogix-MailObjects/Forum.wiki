@@ -1,5 +1,3 @@
-**SOP Document:**
-
 # Standard Operating Procedure (SOP)
 ## Mailing Preparation and Processing
 
@@ -129,18 +127,11 @@ Printed above the barcode and recipient info, Mail-ID is used to identify, searc
 - No jobs in Processing
 - Containers correct and marked
 - Presorting Checklist reviewed and printed
+- No Item remained in Presorting Checklist
 - No Pending jobs remain
-
 ---
 
 ## 13. Mailing Closure and Dispatch
 1. Verify checklist
-2. Close mailing in system
+2. Finalize and Submit Mailing in system
 3. Release for dispatch
-
----
-
-## 14. Records
-- Presorting Checklists
-- Job and container logs
-- Mailing closure confirmations
