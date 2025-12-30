@@ -1,4 +1,4 @@
 ### **Contact us**
-* Website: https://support.headlogix.com
+* Website: https://www.headlogix.com
 * Email: [support@headlogix.com](mailto:support@headlogix.com)
-* Tel:+1 (000) 000-0000
+* Tel:+1 (404) 428-4000
