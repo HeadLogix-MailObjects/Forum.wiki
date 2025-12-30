@@ -124,10 +124,10 @@ When a container reaches capacity, follow these steps to split:
 ### 8.2 Mail Rate & Overflow Matrix
 | Mail Type | Automated | Rate Name | Tray Requirement | Min Volume | Overflow Rule |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **LETTER** | ✅ Y | 5D / AADC | Optional | 150 | -1 tray permitted |
-| **LETTER** | ✅ Y | MIXED AADC | **Required** | N/A | -1 tray permitted |
+| **LETTER** | ✅ Y | 5D / AADC | Optional | 150 | One tray permitted |
+| **LETTER** | ✅ Y | MIXED AADC | **Required** | N/A | One tray permitted |
 | **LETTER** | ❌ N | AADC | **Required** | Full Tray | **NOT permitted** |
-| **FLAT** | ✅ Y | 5D / 3D / ADC | Optional | 50 | -1 tray permitted |
+| **FLAT** | ✅ Y | 5D / 3D / ADC | Optional | 50 | One tray permitted |
 | **FLAT** | ❌ N | 5D / 3D | Optional | 50 | **NOT permitted** |
 
 </details>
