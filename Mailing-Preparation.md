@@ -141,3 +141,19 @@ Printed above the barcode and recipient info, Mail-ID is used to identify, searc
 1. Verify checklist
 2. Finalize and Submit Mailing in system
 3. Release for dispatch
+
+| Mail Type | Is Automated? | Rate Name     | Using Tray | Minimum | Overflow Rule                                |
+|-----------|---------------|---------------|------------|---------|---------------------------------------------|
+| LETTER    | Y             | 5D            | Optional   | 150     | One less than Full Tray is Permitted        |
+| LETTER    | Y             | AADC          | Optional   | 150     | One less than Full Tray is Permitted        |
+| LETTER    | Y             | MIXED ADDC    | **Required** | N/A   | One less than Full Tray is Permitted        |
+| LETTER    | N             | AADC ORIGIN   | **Required** | N/A   | One less than Full Tray is Permitted        |
+| LETTER    | N             | AADC          | **Required** | Full Tray | **Less than Full Tray is NOT Permitted** |
+| LETTER    | N             | MIXED AAADC   | **Required** | N/A   | One less than Full Tray is Permitted        |
+| FLAT      | Y             | 5D            | Optional   | 50      | One less than Full Tray is Permitted        |
+| FLAT      | Y             | 3D            | Optional   | 50      | One less than Full Tray is Permitted        |
+| FLAT      | Y             | ADC           | Optional   | 50      | One less than Full Tray is Permitted        |
+| FLAT      | Y             | MIXED ADC     | **Required** | N/A   | One less than Full Tray is Permitted        |
+| FLAT      | N             | 5D            | Optional   | 50      | **Less than Full Tray is NOT Permitted**    |
+| FLAT      | N             | 3D            | Optional   | 50      | **Less than Full Tray is NOT Permitted**    |
+| FLAT      | N             | ADC           | Optional   | 50      | One less than Full Tray is Permitted        |
