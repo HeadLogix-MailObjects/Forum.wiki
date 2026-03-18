@@ -5,5 +5,5 @@
 - 📞 **Office:** (706) 204-8593  
 - 🚨 **Emergency Support:** (770) 792-1399  
 - 📠 **Fax:** (706) 229-6188  
-- 🌐 **Website:** [www.HeadLogix.com](https://www.headlogix.com)
+- 🌐 **Website:** [www.headlogix.com](https://www.headlogix.com)
 
