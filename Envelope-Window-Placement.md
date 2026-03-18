@@ -22,10 +22,6 @@
 ### Summary of The "Window Patch" Hardware Issue
 High-speed folder-inserters do not read the visual window cut-out; they interact with the physical interior of the envelope. Because window film must be glued to the inside of the paper, it creates an internal ridge or "lip". If the window cut-out is placed too close to *any* edge or fold (less than the minimums outlined above), the machine's insertion fingers or the folded paper itself will crash into this glued ridge, immediately causing a crumple jam. Maintaining the **Recommended Optimal** margins guarantees a smooth, frictionless insert path.
 
-<img width="629" height="409" alt="image" src="https://github.com/user-attachments/assets/05671963-1f77-48bf-b7f9-472c512388d7" />
-
-<img width="692" height="461" alt="image" src="https://github.com/user-attachments/assets/6b917d02-0011-4b97-bf50-a5858690c016" />
-
-<img width="663" height="432" alt="image" src="https://github.com/user-attachments/assets/e40434b5-9640-4f43-bf1c-cf8c1cfe65db" />
+<img width="825" height="563" alt="image" src="https://github.com/user-attachments/assets/158f5f96-cf8d-4f8f-b7a2-5d82f23f1b61" />
 
 
