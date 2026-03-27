@@ -44,7 +44,7 @@ A defined set of mail pieces processed as a unit. Each job belongs to a specific
 * 🟢 **Completed** – Job processing finished.
 
 ### 3.5 Mail-ID (Unique Identifier)
-Each mail piece has a unique **9-digit MID – 6-digit Serial Number**. 
+Each mail piece has a unique **9-digit MID – 7-digit Serial Number**. 
 * **Usage:** Printed above the barcode. Used to identify, search, and verify individual pieces.
 
 </details>
