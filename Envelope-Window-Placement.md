@@ -26,4 +26,4 @@ High-speed folder-inserters do not read the visual window cut-out; they interact
 
 ![image](https://github.com/user-attachments/assets/bc735459-c20f-4b98-8362-727f070ddd06)
 
-![image](https://github.com/user-attachments/assets/6ea90e7f-178c-4f0c-9c85-201e48fc4cc9)
+![image](https://github.com/user-attachments/assets/8bf9e671-ed4b-4c37-ad34-a6cb0bb4d22e)
