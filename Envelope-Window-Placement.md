@@ -22,8 +22,19 @@
 ### Summary of The "Window Patch" Hardware Issue
 High-speed folder-inserters do not read the visual window cut-out; they interact with the physical interior of the envelope. Because window film must be glued to the inside of the paper, it creates an internal ridge or "lip". If the window cut-out is placed too close to *any* edge or fold (less than the minimums outlined above), the machine's insertion fingers or the folded paper itself will crash into this glued ridge, immediately causing a crumple jam. Maintaining the **Recommended Optimal** margins guarantees a smooth, frictionless insert path.
 
-![image](https://github.com/user-attachments/assets/1ca574fa-e91f-4bb9-8441-4d1a8c199612)
+### Cover page Layout (bi-folds)
+![image](https://github.com/user-attachments/assets/0c65ed6b-1ce6-4fdb-ba53-fe4f42de8319)
 
-![image](https://github.com/user-attachments/assets/bc735459-c20f-4b98-8362-727f070ddd06)
+### Cover page Layout (tri-folds)
+![image](https://github.com/user-attachments/assets/eeab3cf8-e50e-4448-b7b5-6f834ece6efc)
 
-![image](https://github.com/user-attachments/assets/8bf9e671-ed4b-4c37-ad34-a6cb0bb4d22e)
+### Envelope Size #10 Layout
+![image](https://github.com/user-attachments/assets/b0bb51af-b0ee-49b8-8364-7e8ec53ba4d7)
+
+### Envelope Size 6x9.5 Layout
+![image](https://github.com/user-attachments/assets/cc12e4b8-4f63-4868-bf1c-09dcb14f55b8)
+
+### Envelope Size 9x12 Layout
+![image](https://github.com/user-attachments/assets/074f3916-d49b-4958-859f-10d329fb9e00)
+
+
