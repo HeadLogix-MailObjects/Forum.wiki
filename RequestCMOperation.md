@@ -9,13 +9,13 @@ This document outlines the fields for `mReq` and `CMLoadItem` objects used in th
 | `CMLoadItems` | Array of CMLoadItem | Input / Output |
 | `LoadType` | Enum (`NotSet`, `Create`, `Search`, `Validate`, `Queue`, `Release`, `BarCode`, `Tracking`, `Label`, `Void`, `TrackingLastEvent`, `Postage`) | Input |
 | `ProcessMessage` | string | Output |
-| `ShipID` | int | Output |
-| `RequestID` | int | Output |
-| `PCPostageInd` | boolean | Input |
+| `ShipID` | int | Input / Output |
+| `RequestID` | int | Input / Output |
+| `PCPostageInd` | boolean | Input / Output |
 | `DraftInd` | boolean | Input |
 | `ErrorInd` | boolean | Output |
 | `RetunFullListWhenErrorRaised` | boolean | Input |
-| `MethodPaymentType` | Enum (`Default`, `PermitSystem`, `FederalAgency`, `PCPostage`, `SmartMeter`, `OtherMeter`, `Stamps`) | Input |
+| `MethodPaymentType` | Enum (`Default`, `PermitSystem`, `FederalAgency`, `PCPostage`, `SmartMeter`, `OtherMeter`, `Stamps`) | Input / Output |
 | `BarcodeTransparentBackColorInd` | boolean | Obsoleted |
 | `IMbOCRFontInd` | boolean | Obsoleted |
 | `JsonResponseInd` | boolean | Input |
