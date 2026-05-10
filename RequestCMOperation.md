@@ -172,3 +172,83 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 | **10220001** | `Defined_USPS_Form_PS5630_V1` | USPS SCAN Form (PS Form 5630). |
 | **10220101** | `Defined_USPS_Form_PS3665_V1` | USPS Certificate of Mailing (PS Form 3665). |
 | **10220201** | `Defined_USPS_Form_PS3877_V1` | USPS Firm Mailing Book for Accountable Mail (PS Form 3877). |
+
+# How to Create Different Mailings
+
+## `No Extra Service` (Plain or Regular)
+> - **`ShipTypeID`**:
+>   * for Priority: `12`
+>   * for First-Class (Letter or Flat): `2`
+> - **`EnvelopeTypeID`**: 
+>   * for First-Class Letter: `SIZE_10`, `SIZE_6X9`
+>   * for First-Class Flat:  `SIZE_6X9`, `SIZE_9X12`
+>   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
+>   * for Priority Variable Zone Rate: `CUSTOM_BOX`
+> - **`NoERRInd`**: `True`
+> - **`RestrictedInd`**: `False`
+
+## Including `Certified` Extra Services
+> - **`ShipTypeID`**:
+>   * for Priority: `1`
+>   * for First-Class (Letter or Flat): `7`
+> - **`EnvelopeTypeID`**: 
+>   * for First-Class Letter: `SIZE_10`, `SIZE_6X9`
+>   * for First-Class Flat:  `SIZE_6X9`, `SIZE_9X12`
+>   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
+>   * for Priority Variable Zone Rate: `CUSTOM_BOX`
+> - **`NoERRInd`**: `True`
+> - **`RestrictedInd`**: `False`
+
+## Including `Certified` + `Electronic Return Receipt` Extra Services
+> - **`ShipTypeID`**:
+>   * for Priority: `1`
+>   * for First-Class (Letter or Flat): `7`
+> - **`EnvelopeTypeID`**: 
+>   * for First-Class Letter: `SIZE_10`, `SIZE_6X9`
+>   * for First-Class Flat:  `SIZE_6X9`, `SIZE_9X12`
+>   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
+>   * for Priority Variable Zone Rate: `CUSTOM_BOX`
+> - **`NoERRInd`**: `False`
+> - **`RestrictedInd`**: `False`
+
+## Including `Certified` + `Restricted Delivery Requested` Services
+> - **`ShipTypeID`**:
+>   * for Priority: `1`
+>   * for First-Class (Letter or Flat): `7`
+> - **`EnvelopeTypeID`**: 
+>   * for First-Class Letter: `SIZE_10`, `SIZE_6X9`
+>   * for First-Class Flat:  `SIZE_6X9`, `SIZE_9X12`
+>   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
+>   * for Priority Variable Zone Rate: `CUSTOM_BOX`
+> - **`NoERRInd`**: `True`
+> - **`RestrictedInd`**: `True`
+
+## Including `Certified` + `Restricted Delivery Requested` + `Electronic Return Receipt` Services
+> - **`ShipTypeID`**:
+>   * for Priority: `1`
+>   * for First-Class (Letter or Flat): `7`
+> - **`EnvelopeTypeID`**: 
+>   * for First-Class Letter: `SIZE_10`, `SIZE_6X9`
+>   * for First-Class Flat:  `SIZE_6X9`, `SIZE_9X12`
+>   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
+>   * for Priority Variable Zone Rate: `CUSTOM_BOX`
+> - **`NoERRInd`**: `False`
+> - **`RestrictedInd`**: `True`
+
+## Including `Signature Confirmation` Services
+> - **`ShipTypeID`**:
+>   * for Priority: `12`
+> - **`EnvelopeTypeID`**: 
+>   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
+>   * for Priority Variable Zone Rate: `CUSTOM_BOX`
+> - **`NoERRInd`**: `False`
+> - **`RestrictedInd`**: `False`
+
+## Including `Signature Confirmation` + `Restricted Delivery Requested` Services
+> - **`ShipTypeID`**:
+>   * for Priority: `12`
+> - **`EnvelopeTypeID`**: 
+>   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
+>   * for Priority Variable Zone Rate: `CUSTOM_BOX`
+> - **`NoERRInd`**: `False`
+> - **`RestrictedInd`**: `True`
