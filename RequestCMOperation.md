@@ -2,6 +2,23 @@
 
 This document outlines the fields for `mReq` and `CMLoadItem` objects used in the `RequestCMOperation` web method. Both objects are present in the SOAP Request and Response envelopes, so their schema direction is fundamentally **Input / Output** (though some fields may functionally serve strictly as outputs, such as error messages and base64 generated images).
 
+## Understanding "Default" Enum Values
+
+Several fields within the `mReq` and `CMLoadItem` objects utilize enumerations that include a `Default` (or `DEFAULT`) option. 
+
+Passing `Default` acts as a **passthrough command** to the server. It instructs the API to ignore the payload value for that specific field and instead fallback to the pre-configured account or system-level settings associated with your `LicenseID` or `ClientID`.
+
+**The Fallback Logic:**
+1. **If `Default` is passed (or the field is omitted):** The server processes the request using your established account preferences.
+2. **If a specific Enum is passed (e.g., `High`, `PDF`, `SIZE_10`):** The server overrides your account preferences for this specific transaction and strictly enforces the requested value.
+
+### Examples in Practice:
+
+* **`MethodPaymentType`:** * If set to `Default`, the server will charge the postage to the primary payment method configured on your account. 
+  * If set to `PCPostage`, it will explicitly force the transaction through the PC Postage gateway, overriding your standard account settings.
+* **`EnvelopeTypeID`:** * Passing `DEFAULT` allows the server to automatically calculate the best envelope size based on routing rules. 
+  * Passing `SIZE_6X9` forces the rendering engine to strict 6x9 dimensions regardless of the template's standard behavior.
+
 ## `mReq` Fields
 
 | Name Field | Type | Direction |
@@ -55,7 +72,7 @@ This document outlines the fields for `mReq` and `CMLoadItem` objects used in th
 | `WaiverOfSigInd` | boolean | Obsoleted |
 | `AdrsServReqInd` | boolean | Obsoleted |
 | `RestrictedInd` | boolean | Input / Output |
-| `CMMessage` | string | Input / Output |
+| `CMMessage` | string | Output |
 | `UserID` | int | Input / Output |
 | `UserName` | string | Input / Output |
 | `BarCodeImage` | base64Binary | Output |
