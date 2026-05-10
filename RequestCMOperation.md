@@ -4,25 +4,30 @@ This document outlines the fields for `mReq` and `CMLoadItem` objects used in th
 
 ## Understanding "Default" Enum Values
 
-Several fields within the `mReq` and `CMLoadItem` objects utilize enumerations that include a `Default` (or `DEFAULT`) option. 
+Several fields within the `mReq` and `CMLoadItem` objects utilize enumerations that include a `Default` (or `DEFAULT`) option.
 
 Passing `Default` acts as a **passthrough command** to the server. It instructs the API to ignore the payload value for that specific field and instead fallback to the pre-configured account or system-level settings associated with your `LicenseID` or `ClientID`.
 
 **The Fallback Logic:**
+
 1. **If `Default` is passed (or the field is omitted):** The server processes the request using your established account preferences.
 2. **If a specific Enum is passed (e.g., `High`, `PDF`, `SIZE_10`):** The server overrides your account preferences for this specific transaction and strictly enforces the requested value.
 
 ### Examples in Practice:
 
-* **`MethodPaymentType`:** * If set to `Default`, the server will charge the postage to the primary payment method configured on your account. 
-  * If set to `PCPostage`, it will explicitly force the transaction through the PC Postage gateway, overriding your standard account settings.
-* **`EnvelopeTypeID`:** * Passing `DEFAULT` allows the server to automatically calculate the best envelope size based on routing rules. 
-  * Passing `SIZE_6X9` forces the rendering engine to strict 6x9 dimensions regardless of the template's standard behavior.
+* **`MethodPaymentType`:** * If set to `Default`, the server will charge the postage to the primary payment method configured on your account.
+* If set to `PCPostage`, it will explicitly force the transaction through the PC Postage gateway, overriding your standard account settings.
+
+
+* **`EnvelopeTypeID`:** * Passing `DEFAULT` allows the server to automatically calculate the best envelope size based on routing rules.
+* Passing `SIZE_6X9` forces the rendering engine to strict 6x9 dimensions regardless of the template's standard behavior.
+
+
 
 ## `mReq` Fields
 
 | Name Field | Type | Direction |
-| :--- | :--- | :--- |
+| --- | --- | --- |
 | `CMLoadItems` | Array of CMLoadItem | Input / Output |
 | `LoadType` | Enum (`NotSet`, `Create`, `Search`, `Validate`, `Queue`, `Release`, `BarCode`, `Tracking`, `Label`, `Void`, `TrackingLastEvent`, `Postage`) | Input |
 | `ProcessMessage` | string | Output |
@@ -38,12 +43,10 @@ Passing `Default` acts as a **passthrough command** to the server. It instructs 
 | `JsonResponseInd` | boolean | Input |
 | `JsonResponse` | string | Output |
 
-<br>
-
 ## `CMLoadItem` Fields
 
 | Name Field | Type | Direction |
-| :--- | :--- | :--- |
+| --- | --- | --- |
 | `ClientArticleID` | string | Input / Output |
 | `ShippingID` | int | Input / Output |
 | `ShipTypeID` | int | Input / Output |
@@ -124,9 +127,48 @@ Passing `Default` acts as a **passthrough command** to the server. It instructs 
 | `RetEnvTrackingNo` | string | Output |
 | `RetEnvBarcodeNo` | string | Output |
 | `RetEnvLabelImage` | base64Binary | Output |
-| `RetEnvelopeTypeID` | Enum (`DEFAULT`, `SIZE_10`, `SIZE_6X9`, `SIZE_9X12`, `SIZE_9`, `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`, `FedExEnvelope`, `FedExPak`, `FedEx10kgBox`, `FedEx25kgBox`, `FedExSmallBox`, `FedExMediumBox`, `FedExLargeBox`, `FedExExtraLargeBox`) | Input / Output |
+| `RetEnvelopeTypeID` | Enum (`DEFAULT`, `SIZE_10`, `SIZE_6X9`, `SIZE_9X12`, `SIZE_9`, `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`, `FedExEnvelope`, `FedExPak`, `FedEx10kgBox`, `FedEx25kgBox`, `FedExSmallBox`, `FedExMediumBox`, `FedExLargeBox`, `FedExExtraLargeBox`, `CUSTOM_BOX`) | Input / Output |
 | `TotalPostageAmt` | decimal | Input / Output |
 | `RecipientPhoneNo` | string | Input / Output |
 | `ImageResolution` | Enum (`Default`, `High`, `Medium`, `Low`) | Input |
 | `OutputFileFormat` | Enum (`PNG`, `JPG`, `TIFF`, `PDF`, `ZPL`) | Input |
-| `LayoutCode` | int | Input |
+| `OutboundLabelLayoutCode` | int | Input |
+| `ReturnLabelLayoutCode` | int | Input |
+
+### USPS Layout Codes (`OutboundLabelLayoutCode` / `ReturnLabelLayoutCode`)
+
+### Understanding Default Layout Behavior (`Code = 0`)
+
+The `OutboundLabelLayoutCode` and `ReturnLabelLayoutCode` fields are integers used to explicitly dictate the visual formatting and dimensions of the generated labels or documents.
+
+However, if these fields are omitted from your request, or explicitly passed as `0` (Not Determined), the API is designed to automatically resolve the best layout for you:
+
+**The Fallback Logic:**
+If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server evaluates the `TemplateID` or `EnvelopeTypeID` provided in the request and automatically applies the **Version 1 (V1)** standard layout for that specific media type.
+
+**Examples in Practice:**
+
+* **Scenario A:** You are generating a Priority Mail label but pass `OutboundLabelLayoutCode = 0`. The system will automatically select `10210101` (`Defined_USPS_Label_Package_V1`), returning the standard 4x6 package label.
+* **Scenario B:** You are generating a First-Class Mail letter but pass `OutboundLabelLayoutCode = 0`. The system will automatically select `10210001` (`Defined_USPS_Label_Envelope_V1`), returning the standard compact window envelope layout.
+
+| LayoutCode Number | Name | Description |
+| --- | --- | --- |
+| **10200101** | `Defined_USPS_Component_IMpb_BarcodeOnly` | USPS Standalone IMpb Component. Version 1: Barcode Only. |
+| **10200102** | `Defined_USPS_Component_IMpb_BarcodeAndTrackingNumberOnly` | USPS Standalone IMpb Component. Version 2: Barcode and TrackingNumber Only. |
+| **10200103** | `Defined_USPS_Component_IMpb_Full` | USPS Standalone IMpb Component. Version 3: Barcode with Horizontal Identification Bars, Banner, and Tracking Digits. |
+| **10200201** | `Defined_USPS_Component_IMb_BarcodeOnly` | USPS Standalone IMb Component. Version 1: Barcode Only. |
+| **10210001** | `Defined_USPS_Label_Envelope_V1` | USPS First-Class Mail (Compact Edition). Window Size: 6.5"(W) x 2.42"(H). |
+| **10210002** | `Defined_USPS_Label_Envelope_V2` | USPS First-Class Mail (Compact Edition). Window Size: 6.5"(W) x 2.42"(H). Formatted on Tri-Folded Letter for Envelope Size #10 (4.125" x 9.5"). |
+| **10210003** | `Defined_USPS_Label_Envelope_V3` | USPS First-Class Mail. Window Size: 6.5"(W) x 3.25"(H). |
+| **10210004** | `Defined_USPS_Label_Envelope_V4` | USPS First-Class Mail. Window Size: 6.5"(W) x 3.25"(H). Formatted on Letter for Catalog #10 1/2 (9.0" x 12.0") or Bi-Folded Letter for Booklet #6 5/8 (6.0" x 9.5"). |
+| **10210101** | `Defined_USPS_Label_Package_V1` | USPS Priority Mail Label (includes Parcel, Return Priority). Size 4"(W) x 6"(H). |
+| **10210102** | `Defined_USPS_Label_Package_V2` | USPS Priority Mail Label. Size 4"(W) x 6"(H). Formatted on Landscape Letter (Left Side). |
+| **10210103** | `Defined_USPS_Label_Package_V3` | USPS Priority Mail Label. Size 4"(W) x 6"(H). Formatted on Landscape Letter (Right Side). |
+| **10210201** | `Defined_USPS_Label_BRM_V1` | USPS Business Reply Mail (BRM). Size 3.5"(W) x 2"(H). |
+| **10210202** | `Defined_USPS_Label_BRM_V2` | USPS Business Reply Mail (BRM). Size 3.5"(W) x 2"(H). Formatted on Tri-Folded Letter for Commercial Envelope #9 (3.875" x 8.875"). |
+| **10210203** | `Defined_USPS_Label_BRM_V3` | USPS Business Reply Mail (BRM). Size 3.5"(W) x 2"(H). Formatted on Landscape Letter for Catalog #10 1/2 (9.0" x 12.0"). |
+| **10210301** | `Defined_USPS_Label_Tray_V1` | USPS Standard Commercial Tray Label. Size 3.5"(W) x 2"(H). |
+| **10210401** | `Defined_USPS_Label_Container_V1` | USPS Standard Container / Sack Label. Size 11"(W) x 8"(H). Formatted on Landscape Letter. |
+| **10220001** | `Defined_USPS_Form_PS5630_V1` | USPS SCAN Form (PS Form 5630). |
+| **10220101** | `Defined_USPS_Form_PS3665_V1` | USPS Certificate of Mailing (PS Form 3665). |
+| **10220201** | `Defined_USPS_Form_PS3877_V1` | USPS Firm Mailing Book for Accountable Mail (PS Form 3877). |
