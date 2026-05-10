@@ -179,11 +179,13 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 > - **`ShipTypeID`**:
 >   * for Priority: `12`
 >   * for First-Class (Letter or Flat): `2`
+>   * for USPS Ground Advantage: `13`
 > - **`EnvelopeTypeID`**: 
 >   * for First-Class Letter: `SIZE_10`, `SIZE_6X9`
 >   * for First-Class Flat:  `SIZE_6X9`, `SIZE_9X12`
 >   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
 >   * for Priority Variable Zone Rate: `CUSTOM_BOX`
+>   * for USPS Ground Advantage: `CUSTOM_BOX`
 > - **`NoERRInd`**: `True`
 > - **`RestrictedInd`**: `False`
 
@@ -238,17 +240,21 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 ## Including `Signature Confirmation` Services
 > - **`ShipTypeID`**:
 >   * for Priority: `12`
+>   * for USPS Ground Advantage: `13`
 > - **`EnvelopeTypeID`**: 
 >   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
 >   * for Priority Variable Zone Rate: `CUSTOM_BOX`
+>   * for USPS Ground Advantage: `CUSTOM_BOX`
 > - **`NoERRInd`**: `False`
 > - **`RestrictedInd`**: `False`
 
 ## Including `Signature Confirmation` + `Restricted Delivery Requested` Services
 > - **`ShipTypeID`**:
 >   * for Priority: `12`
+>   * for USPS Ground Advantage: `13`
 > - **`EnvelopeTypeID`**: 
 >   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
 >   * for Priority Variable Zone Rate: `CUSTOM_BOX`
+>   * for USPS Ground Advantage: `CUSTOM_BOX`
 > - **`NoERRInd`**: `False`
 > - **`RestrictedInd`**: `True`
