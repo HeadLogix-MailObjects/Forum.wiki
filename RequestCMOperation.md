@@ -177,7 +177,7 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 
 ## `No Extra Service` (Plain or Regular)
 > - **`ShipTypeID`**:
->   * for Priority: `12`
+>   * for Priority: `1`
 >   * for First-Class (Letter or Flat): `2`
 >   * for USPS Ground Advantage: `13`
 > - **`EnvelopeTypeID`**: 
@@ -191,7 +191,7 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 
 ## Including `Certified` Extra Services
 > - **`ShipTypeID`**:
->   * for Priority: `1`
+>   * for Priority: `12`
 >   * for First-Class (Letter or Flat): `7`
 > - **`EnvelopeTypeID`**: 
 >   * for First-Class Letter: `SIZE_10`, `SIZE_6X9`
@@ -203,7 +203,7 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 
 ## Including `Certified` + `Electronic Return Receipt` Extra Services
 > - **`ShipTypeID`**:
->   * for Priority: `1`
+>   * for Priority: `12`
 >   * for First-Class (Letter or Flat): `7`
 > - **`EnvelopeTypeID`**: 
 >   * for First-Class Letter: `SIZE_10`, `SIZE_6X9`
@@ -215,7 +215,7 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 
 ## Including `Certified` + `Restricted Delivery Requested` Services
 > - **`ShipTypeID`**:
->   * for Priority: `1`
+>   * for Priority: `12`
 >   * for First-Class (Letter or Flat): `7`
 > - **`EnvelopeTypeID`**: 
 >   * for First-Class Letter: `SIZE_10`, `SIZE_6X9`
@@ -227,7 +227,7 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 
 ## Including `Certified` + `Restricted Delivery Requested` + `Electronic Return Receipt` Services
 > - **`ShipTypeID`**:
->   * for Priority: `1`
+>   * for Priority: `12`
 >   * for First-Class (Letter or Flat): `7`
 > - **`EnvelopeTypeID`**: 
 >   * for First-Class Letter: `SIZE_10`, `SIZE_6X9`
@@ -239,7 +239,7 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 
 ## Including `Signature Confirmation` Services
 > - **`ShipTypeID`**:
->   * for Priority: `12`
+>   * for Priority: `1`
 >   * for USPS Ground Advantage: `13`
 > - **`EnvelopeTypeID`**: 
 >   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
@@ -250,7 +250,7 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 
 ## Including `Signature Confirmation` + `Restricted Delivery Requested` Services
 > - **`ShipTypeID`**:
->   * for Priority: `12`
+>   * for Priority: `1`
 >   * for USPS Ground Advantage: `13`
 > - **`EnvelopeTypeID`**: 
 >   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
