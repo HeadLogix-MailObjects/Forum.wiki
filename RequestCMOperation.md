@@ -258,3 +258,25 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 >   * for USPS Ground Advantage: `CUSTOM_BOX`
 > - **`NoERRInd`**: `False`
 > - **`RestrictedInd`**: `True`
+
+## USPS Tracking Number
+> * Tracking numbers starting with `92` or `93` indicate an AI code, meaning the mailing payment type is Commercial (Permit or Metered).
+> * Tracking numbers starting with `94` are currently assigned to Online Certified Mail vendors.
+> * The 3 digits following the AI code are called the STC code, which identifies the mail class and extra services.
+
+The tracking number structure for Permit and Metered mailings according to the following STC mappings:
+
+* Plain First-Class Letter & Flat: `000`
+* Plain Priority Mail: `055`
+* Certified First-Class Letter & Flat: `071`
+* Certified First-Class Letter & Flat + Electronic Return Receipt: `148`
+* Certified First-Class Letter & Flat + Restricted Delivery: `149`
+* Certified First-Class Letter & Flat + Electronic Return Receipt + Restricted Delivery: `360`
+* Certified Priority Mail: `026`
+* Certified Priority Mail + Electronic Return Receipt: `028`
+* Certified Priority Mail + Restricted Delivery: `032`
+* Certified Priority Mail + Electronic Return Receipt + Restricted Delivery: `081`
+* Priority Mail + Signature Confirmation: `055`
+* Priority Mail + Signature Confirmation + Electronic Return Receipt: `108`
+* Priority Mail + Signature Confirmation + Restricted Delivery: `983`
+
