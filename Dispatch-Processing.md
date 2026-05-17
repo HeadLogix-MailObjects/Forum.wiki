@@ -48,18 +48,18 @@ sequenceDiagram
     
     created ->>+ opened : Call 'CreateDispatch' by Client
     opened ->> opened : Call 'AddMailPiecestoDispatch' by Client
-    opened -->>- opened : Call 'RemoveMailPiecesfromDispatch' by Client
+    opened ->>- opened : Call 'RemoveMailPiecesfromDispatch' by Client
     opened ->> closed : Call 'CloseDispatch' by Client
-    closed ->>+ processed : HeadLogix Processing
-    processed ->> processed : Apply 'NCOA'
-    processed ->> processed : Apply 'CASS'
-    processed ->> processed : Apply 'Presorting Algo'
-    processed ->> processed : Obtain 'Tray Labels'
-    processed ->> processed : Obtain 'Container Labels'
+    closed -->>+ processed : HeadLogix Processing
+    processed -->> processed : Apply 'NCOA'
+    processed -->> processed : Apply 'CASS'
+    processed -->> processed : Apply 'Presorting Algo'
+    processed -->> processed : Obtain 'Tray Labels'
+    processed -->> processed : Obtain 'Container Labels'
     processed -->>- processed : Obtain 'Presorting Report Instruction'
-    processed ->> opened : Reopen Dispatch for New Modifications (If Needed Call 'ReopenDispatch' by Client)
+    processed ->> opened : Call 'ReopenDispatch' by Client for New Modifications if Needed
     processed ->> canceled : Call 'CancelDispatch' by Client before 4:00 PM
-    processed ->> dispatched : HeadLogix Processing at 4:00 PM
+    processed -->> dispatched : HeadLogix Processing at 4:00 PM
 ```
 ---
 
