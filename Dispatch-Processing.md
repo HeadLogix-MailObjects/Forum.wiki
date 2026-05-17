@@ -39,8 +39,7 @@ Below is the timeline of the dispatch process. It defines the specific status of
 ```mermaid
 sequenceDiagram
     participant created as CREATE
-    participant opened as Status: OPENED
-    participant changing as Modify
+    participant opened as Status: OPENED    
     participant closed as Status: CLOSED
     participant processed as Status: PROCESSED
     participant canceled as Status: CANCELED
@@ -48,9 +47,9 @@ sequenceDiagram
     autonumber
     
     created ->> opened : Call 'CreateDispatch' by Client
-    opened ->> changing : Call 'AddMailPiecestoDispatch' by Client
-    opened ->> changing : Call 'RemoveMailPiecesfromDispatch' by Client
-    changing ->> closed : Call 'CloseDispatch' by Client
+    opened ->> opened : Call 'AddMailPiecestoDispatch' by Client
+    opened ->> opened : Call 'RemoveMailPiecesfromDispatch' by Client
+    opened ->> closed : Call 'CloseDispatch' by Client
     closed ->> processed : HeadLogix Processing
     processed ->> processed : Apply 'NCOA'
     processed ->> processed : Apply 'CASS'
