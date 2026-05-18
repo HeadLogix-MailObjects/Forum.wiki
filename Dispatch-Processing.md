@@ -59,7 +59,7 @@ sequenceDiagram
     processed -->>- processed : Obtain 'Presorting Report Instruction'
     processed ->> opened : Call 'ReopenDispatch' by Client for New Modifications if Needed
     processed ->> canceled : Call 'CancelDispatch' by Client before 4:00 PM
-    processed -->> dispatched : HeadLogix Processing at 4:00 PM
+    processed -->> dispatched : HeadLogix Processing (submit the dispatch data to USPS) at 4:00 PM
 ```
 ---
 
