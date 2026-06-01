@@ -80,4 +80,4 @@ The following table provides a comprehensive list of all system functions relate
 | `GetDispatchPresortingReport` | Obtains a presorting instruction report to guide facility operators during preparation. **Allowed Status:** `Processed`. |
 | `GetDispatchDetailsInfo` | Retrieves comprehensive data about a dispatch, including its associated mailpieces, trays, and containers. **Allowed Status:** `Processed` or `Dispatched`. |
 | `GetDispatches` | Retrieves a summary list of dispatches within a specified date range (excludes granular tray, container, and mailpiece data). **Allowed Status:** Available at any time. |
-| `ConsolidateDispatches` | Merges two dispatches and reapplies the presorting algorithm to generate updated tray labels, container labels, and operator instructions. **Allowed Status:** Each dispatch must be `Opened` or `Processed`. |
+| `ConsolidateDispatches` | Merges multi dispatches and reapplies the presorting algorithm to generate updated tray labels, container labels, and operator instructions. **Allowed Status:** Each dispatch must be `Opened` or `Processed`. |
