@@ -15,12 +15,14 @@ Passing `Default` acts as a **passthrough command** to the server. It instructs 
 
 ### Examples in Practice:
 
-* **`MethodPaymentType`:** If set to `Default`, the server will charge the postage to the primary payment method configured on your account.
-* If set to `PCPostage`, it will explicitly force the transaction through the PC Postage gateway, overriding your standard account settings.
+* **`MethodPaymentType`:**
+  * If set to `Default`, the server will charge the postage to the primary payment method configured on your account.
+  * If set to `PCPostage`, it will explicitly force the transaction through the PC Postage gateway, overriding your standard account settings.
 
 
-* **`EnvelopeTypeID`:** Passing `DEFAULT` allows the server to automatically calculate the best envelope size based on routing rules.
-* Passing `SIZE_6X9` forces the rendering engine to strict 6x9 dimensions regardless of the template's standard behavior.
+* **`EnvelopeTypeID`:** 
+  * Passing `DEFAULT` allows the server to automatically calculate the best envelope size based on routing rules.
+  * Passing `SIZE_6X9` forces the rendering engine to strict 6x9 dimensions regardless of the template's standard behavior.
 
 
 
