@@ -171,6 +171,7 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 | **10210203** | `Defined_USPS_Label_BRM_V3` | `RetEnvTypeID` = 2 (USPS BRM Envelope) | USPS Business Reply Mail (BRM). Size 3.5"(W) x 2"(H). Formatted on Landscape Letter for Catalog #10 1/2 (9.0" x 12.0"). |
 | **10210301** | `Defined_USPS_Label_Tray_V1` | N/A | USPS Standard Commercial Tray Label. Size 3.5"(W) x 2"(H). |
 | **10210401** | `Defined_USPS_Label_Container_V1` | N/A | USPS Standard Container / Sack Label. Size 11"(W) x 8"(H). Formatted on Landscape Letter. |
+| **10210402** | `Defined_USPS_Label_Container_V2` | N/A | USPS Standard Container / Sack Label. Size 6"(W) x 4"(H). including 2D Matrix Barcode.  |
 | **10220001** | `Defined_USPS_Form_PS5630_V1` | N/A | USPS SCAN Form (PS Form 5630). |
 | **10220101** | `Defined_USPS_Form_PS3665_V1` | N/A | USPS Certificate of Mailing (PS Form 3665). |
 | **10220201** | `Defined_USPS_Form_PS3877_V1` | N/A | USPS Firm Mailing Book for Accountable Mail (PS Form 3877). |
