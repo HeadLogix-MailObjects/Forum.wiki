@@ -155,6 +155,7 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 
 | LayoutCode Number | Name | Matched By | Description |
 | --- | --- | --- | --- |
+| **10100101** | `Defined_HeadLogix_Mailobjects_PresortingChecklistReport_V1` | N/A | HeadLogix: Mailobjects Presorting Checklist Report Version 1 on Portrait Letter Page. |
 | **10200101** | `Defined_USPS_Component_IMpb_BarcodeOnly` | N/A | USPS Standalone IMpb Component. Version 1: Barcode Only. |
 | **10200102** | `Defined_USPS_Component_IMpb_BarcodeAndTrackingNumberOnly` | N/A | USPS Standalone IMpb Component. Version 2: Barcode and TrackingNumber Only. |
 | **10200103** | `Defined_USPS_Component_IMpb_Full` | N/A | USPS Standalone IMpb Component. Version 3: Barcode with Horizontal Identification Bars, Banner, and Tracking Digits. |
