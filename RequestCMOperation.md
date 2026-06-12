@@ -153,29 +153,29 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 * **Scenario A:** You are generating a Priority Mail label but pass `OutboundLabelLayoutCode = 0`. The system will automatically select `10210101` (`Defined_USPS_Label_Package_V1`), returning the standard 4x6 package label.
 * **Scenario B:** You are generating a First-Class Mail letter but pass `OutboundLabelLayoutCode = 0`. The system will automatically select `10210001` (`Defined_USPS_Label_Envelope_V1`), returning the standard compact window envelope layout.
 
-| LayoutCode Number | Name | Matched By | Description |
-| --- | --- | --- | --- |
-| **10100101** | `Defined_HeadLogix_Mailobjects_PresortingChecklistReport_V1` | N/A | HeadLogix: Mailobjects Presorting Checklist Report Version 1 on Portrait Letter Page. |
-| **10200101** | `Defined_USPS_Component_IMpb_BarcodeOnly` | N/A | USPS Standalone IMpb Component. Version 1: Barcode Only. |
-| **10200102** | `Defined_USPS_Component_IMpb_BarcodeAndTrackingNumberOnly` | N/A | USPS Standalone IMpb Component. Version 2: Barcode and TrackingNumber Only. |
-| **10200103** | `Defined_USPS_Component_IMpb_Full` | N/A | USPS Standalone IMpb Component. Version 3: Barcode with Horizontal Identification Bars, Banner, and Tracking Digits. |
-| **10200201** | `Defined_USPS_Component_IMb_BarcodeOnly` | N/A | USPS Standalone IMb Component. Version 1: Barcode Only. |
-| **10210001** | `Defined_USPS_Label_Envelope_V1` | `ShipTypeID` is `7` or `2` and `EnvelopeTypeID` is `SIZE_10` | USPS First-Class Mail (Compact Edition). Window Size: 6.5"(W) x 2.42"(H). |
-| **10210002** | `Defined_USPS_Label_Envelope_V2` | `ShipTypeID` is `7` or `2` and `EnvelopeTypeID` is `SIZE_10` | USPS First-Class Mail (Compact Edition). Window Size: 6.5"(W) x 2.42"(H). Formatted on Tri-Folded Letter for Envelope Size #10 (4.125" x 9.5"). |
-| **10210003** | `Defined_USPS_Label_Envelope_V3` | `ShipTypeID` is `7` or `2` and `EnvelopeTypeID` is not `SIZE_10` | USPS First-Class Mail. Window Size: 6.5"(W) x 3.25"(H). |
-| **10210004** | `Defined_USPS_Label_Envelope_V4` | `ShipTypeID` is `7` or `2` and `EnvelopeTypeID` is not `SIZE_10` | USPS First-Class Mail. Window Size: 6.5"(W) x 3.25"(H). Formatted on Letter for Catalog #10 1/2 (9.0" x 12.0") or Bi-Folded Letter for Booklet #6 5/8 (6.0" x 9.5"). |
-| **10210101** | `Defined_USPS_Label_Package_V1` | `ShipTypeID` is `1`, `12`, `13` or `RetEnvTypeID` = 3 (USPS Return Label) | USPS Priority Mail Label (includes Parcel, Return Priority). Size 4"(W) x 6"(H). |
-| **10210102** | `Defined_USPS_Label_Package_V2` | `ShipTypeID` is `1`, `12`, `13` or `RetEnvTypeID` = 3 (USPS Return Label) | USPS Priority Mail Label. Size 4"(W) x 6"(H). Formatted on Landscape Letter (Left Side). |
-| **10210103** | `Defined_USPS_Label_Package_V3` | `ShipTypeID` is `1`, `12`, `13` or `RetEnvTypeID` = 3 (USPS Return Label) | USPS Priority Mail Label. Size 4"(W) x 6"(H). Formatted on Landscape Letter (Right Side). |
-| **10210201** | `Defined_USPS_Label_BRM_V1` | `RetEnvTypeID` = 2 (USPS BRM Envelope) | USPS Business Reply Mail (BRM). Size 3.5"(W) x 2"(H). |
-| **10210202** | `Defined_USPS_Label_BRM_V2` | `RetEnvTypeID` = 2 (USPS BRM Envelope) | USPS Business Reply Mail (BRM). Size 3.5"(W) x 2"(H). Formatted on Tri-Folded Letter for Commercial Envelope #9 (3.875" x 8.875"). |
-| **10210203** | `Defined_USPS_Label_BRM_V3` | `RetEnvTypeID` = 2 (USPS BRM Envelope) | USPS Business Reply Mail (BRM). Size 3.5"(W) x 2"(H). Formatted on Landscape Letter for Catalog #10 1/2 (9.0" x 12.0"). |
-| **10210301** | `Defined_USPS_Label_Tray_V1` | N/A | USPS Standard Commercial Tray Label. Size 3.5"(W) x 2"(H). |
-| **10210401** | `Defined_USPS_Label_Container_V1` | N/A | USPS Standard Container / Sack Label. Size 11"(W) x 8"(H). Formatted on Landscape Letter. |
-| **10210402** | `Defined_USPS_Label_Container_V2` | N/A | USPS Standard Container / Sack Label. Size 6"(W) x 4"(H). including 2D Matrix Barcode.  |
-| **10220001** | `Defined_USPS_Form_PS5630_V1` | N/A | USPS SCAN Form (PS Form 5630). |
-| **10220101** | `Defined_USPS_Form_PS3665_V1` | N/A | USPS Certificate of Mailing (PS Form 3665). |
-| **10220201** | `Defined_USPS_Form_PS3877_V1` | N/A | USPS Firm Mailing Book for Accountable Mail (PS Form 3877). |
+| LayoutCode Number | Name | Matched By | Description | Samples |
+| --- | --- | --- | --- | --- |
+| **10100101** | `Defined_HeadLogix_Mailobjects_PresortingChecklistReport_V1` | N/A | HeadLogix: Mailobjects Presorting Checklist Report Version 1 on Portrait Letter Page. ||
+| **10200101** | `Defined_USPS_Component_IMpb_BarcodeOnly` | N/A | USPS Standalone IMpb Component. Version 1: Barcode Only. ||
+| **10200102** | `Defined_USPS_Component_IMpb_BarcodeAndTrackingNumberOnly` | N/A | USPS Standalone IMpb Component. Version 2: Barcode and TrackingNumber Only. ||
+| **10200103** | `Defined_USPS_Component_IMpb_Full` | N/A | USPS Standalone IMpb Component. Version 3: Barcode with Horizontal Identification Bars, Banner, and Tracking Digits. ||
+| **10200201** | `Defined_USPS_Component_IMb_BarcodeOnly` | N/A | USPS Standalone IMb Component. Version 1: Barcode Only. ||
+| **10210001** | `Defined_USPS_Label_Envelope_V1` | `ShipTypeID` is `7` or `2` and `EnvelopeTypeID` is `SIZE_10` | USPS First-Class Mail (Compact Edition). Window Size: 6.5"(W) x 2.42"(H). | <kbd><a href="https://github.com/user-attachments/assets/b7963780-5f6d-4004-afe6-fc91059a6e00"><img src="https://github.com/user-attachments/assets/b7963780-5f6d-4004-afe6-fc91059a6e00" width="200"></a></kbd>|
+| **10210002** | `Defined_USPS_Label_Envelope_V2` | `ShipTypeID` is `7` or `2` and `EnvelopeTypeID` is `SIZE_10` | USPS First-Class Mail (Compact Edition). Window Size: 6.5"(W) x 2.42"(H). Formatted on Tri-Folded Letter for Envelope Size #10 (4.125" x 9.5"). ||
+| **10210003** | `Defined_USPS_Label_Envelope_V3` | `ShipTypeID` is `7` or `2` and `EnvelopeTypeID` is not `SIZE_10` | USPS First-Class Mail. Window Size: 6.5"(W) x 3.25"(H). ||
+| **10210004** | `Defined_USPS_Label_Envelope_V4` | `ShipTypeID` is `7` or `2` and `EnvelopeTypeID` is not `SIZE_10` | USPS First-Class Mail. Window Size: 6.5"(W) x 3.25"(H). Formatted on Letter for Catalog #10 1/2 (9.0" x 12.0") or Bi-Folded Letter for Booklet #6 5/8 (6.0" x 9.5"). ||
+| **10210101** | `Defined_USPS_Label_Package_V1` | `ShipTypeID` is `1`, `12`, `13` or `RetEnvTypeID` = 3 (USPS Return Label) | USPS Priority Mail Label (includes Parcel, Return Priority). Size 4"(W) x 6"(H). ||
+| **10210102** | `Defined_USPS_Label_Package_V2` | `ShipTypeID` is `1`, `12`, `13` or `RetEnvTypeID` = 3 (USPS Return Label) | USPS Priority Mail Label. Size 4"(W) x 6"(H). Formatted on Landscape Letter (Left Side). ||
+| **10210103** | `Defined_USPS_Label_Package_V3` | `ShipTypeID` is `1`, `12`, `13` or `RetEnvTypeID` = 3 (USPS Return Label) | USPS Priority Mail Label. Size 4"(W) x 6"(H). Formatted on Landscape Letter (Right Side). ||
+| **10210201** | `Defined_USPS_Label_BRM_V1` | `RetEnvTypeID` = 2 (USPS BRM Envelope) | USPS Business Reply Mail (BRM). Size 3.5"(W) x 2"(H). ||
+| **10210202** | `Defined_USPS_Label_BRM_V2` | `RetEnvTypeID` = 2 (USPS BRM Envelope) | USPS Business Reply Mail (BRM). Size 3.5"(W) x 2"(H). Formatted on Tri-Folded Letter for Commercial Envelope #9 (3.875" x 8.875"). ||
+| **10210203** | `Defined_USPS_Label_BRM_V3` | `RetEnvTypeID` = 2 (USPS BRM Envelope) | USPS Business Reply Mail (BRM). Size 3.5"(W) x 2"(H). Formatted on Landscape Letter for Catalog #10 1/2 (9.0" x 12.0"). ||
+| **10210301** | `Defined_USPS_Label_Tray_V1` | N/A | USPS Standard Commercial Tray Label. Size 3.5"(W) x 2"(H). ||
+| **10210401** | `Defined_USPS_Label_Container_V1` | N/A | USPS Standard Container / Sack Label. Size 11"(W) x 8"(H). Formatted on Landscape Letter. ||
+| **10210402** | `Defined_USPS_Label_Container_V2` | N/A | USPS Standard Container / Sack Label. Size 6"(W) x 4"(H). including 2D Matrix Barcode.  ||
+| **10220001** | `Defined_USPS_Form_PS5630_V1` | N/A | USPS SCAN Form (PS Form 5630). ||
+| **10220101** | `Defined_USPS_Form_PS3665_V1` | N/A | USPS Certificate of Mailing (PS Form 3665). ||
+| **10220201** | `Defined_USPS_Form_PS3877_V1` | N/A | USPS Firm Mailing Book for Accountable Mail (PS Form 3877). ||
 
 # How to Create Different Mailings
 
