@@ -132,10 +132,10 @@ Passing `Default` acts as a **passthrough command** to the server. It instructs 
 | `RetEnvelopeTypeID` | Enum (`DEFAULT`, `SIZE_10`, `SIZE_6X9`, `SIZE_9X12`, `SIZE_9`, `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`, `FedExEnvelope`, `FedExPak`, `FedEx10kgBox`, `FedEx25kgBox`, `FedExSmallBox`, `FedExMediumBox`, `FedExLargeBox`, `FedExExtraLargeBox`, `CUSTOM_BOX`) | Input / Output |
 | `TotalPostageAmt` | decimal | Input / Output |
 | `RecipientPhoneNo` | string | Input / Output |
-| `ImageResolution` | Enum (`Default`, `High`, `Medium`, `Low`) | Input |
+| `ImageResolution` | Enum (`Default`, `High`, `Medium`, `Low`) | Input / Output|
 | `OutputFileFormat` | Enum (`PNG`, `JPG`, `TIFF`, `PDF`, `ZPL`) | Input |
-| `OutboundLabelLayoutCode` | int | Input |
-| `ReturnLabelLayoutCode` | int | Input |
+| `OutboundLabelLayoutCode` | int | Input / Output|
+| `ReturnLabelLayoutCode` | int | Input / Output|
 
 ### USPS Layout Codes (`OutboundLabelLayoutCode` / `ReturnLabelLayoutCode`)
 
