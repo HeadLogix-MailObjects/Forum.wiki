@@ -155,7 +155,7 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 
 | LayoutCode Number | Name and Sample | Matched By | Description |
 | --- | --- | --- | --- |
-| **10100101** | `Defined_HeadLogix_Mailobjects_PresortingChecklistReport_V1` | N/A | HeadLogix: Mailobjects Presorting Checklist Report Version 1 on Portrait Letter Page. |
+| **10100101** | <details><summary>`Defined_HeadLogix_Mailobjects_PresortingChecklistReport_V1`</summary><br><kbd><img src="https://github.com/user-attachments/assets/00aca6ad-6a8f-4445-99da-e89ab1cf0cb0"></kbd></details> | N/A | HeadLogix: Mailobjects Presorting Checklist Report Version 1 on Portrait Letter Page. |
 | **10200101** | <details><summary>`Defined_USPS_Component_IMpb_BarcodeOnly`</summary><br><kbd><img src="https://github.com/user-attachments/assets/8ba033fd-5a6b-4487-b332-85d8f9943033"></kbd></details> | N/A | USPS Standalone IMpb Component. Version 1: Barcode Only. |
 | **10200102** | <details><summary>`Defined_USPS_Component_IMpb_BarcodeAndTrackingNumberOnly`</summary><br><kbd><img src="https://github.com/user-attachments/assets/496f25aa-e903-455a-80c8-4b211544af9c"></kbd></details> | N/A | USPS Standalone IMpb Component. Version 2: Barcode and TrackingNumber Only. |
 | **10200103** | <details><summary>`Defined_USPS_Component_IMpb_Full`</summary><br><kbd><img src="https://github.com/user-attachments/assets/12f47dae-a798-415c-bb65-ee176ab0722c"></kbd></details> | N/A | USPS Standalone IMpb Component. Version 3: Barcode with Horizontal Identification Bars, Banner, and Tracking Digits. |
