@@ -25,6 +25,8 @@ Passing `Default` acts as a **passthrough command** to the server. It instructs 
   * Passing `SIZE_6X9` forces the rendering engine to strict 6x9 dimensions regardless of the template's standard behavior.
 
 
+### Rules and Important Tips
+![Mailobjects Request Label Decision Tree](https://github.com/user-attachments/assets/4f120e3f-489b-445c-8241-9c570e40b3ff)
 
 ## `mReq` Fields
 
