@@ -24,10 +24,15 @@ Passing `Default` acts as a **passthrough command** to the server. It instructs 
   * Passing `DEFAULT` allows the server to automatically calculate the best envelope size based on routing rules.
   * Passing `SIZE_6X9` forces the rendering engine to strict 6x9 dimensions regardless of the template's standard behavior.
 
+---
 
-### Rules and Important Tips
 ![Mailobjects Request Label Decision Tree](https://github.com/user-attachments/assets/4f120e3f-489b-445c-8241-9c570e40b3ff)
 
+---
+
+![How to Create Different Mailings](https://github.com/user-attachments/assets/db78e551-d006-4e2e-b969-6b0308998ae4)
+
+---
 
 <details>
 <summary><b>mReq</b> Fields</summary>
@@ -186,117 +191,3 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 | **10220001** | `Defined_USPS_Form_PS5630_V1` | N/A | USPS SCAN Form (PS Form 5630). |
 | **10220101** | `Defined_USPS_Form_PS3665_V1` | N/A | USPS Certificate of Mailing (PS Form 3665). |
 | **10220201** | `Defined_USPS_Form_PS3877_V1` | N/A | USPS Firm Mailing Book for Accountable Mail (PS Form 3877). |
-
-
-<img width="1055" height="1491" alt="image" src="https://github.com/user-attachments/assets/db78e551-d006-4e2e-b969-6b0308998ae4" />
-
-
-<details>
-<summary>How to Create Different Mailings</summary>
-
-## `No Extra Service` (Plain or Regular)
-> - **`ShipTypeID`**:
->   * for Priority: `1`
->   * for First-Class (Letter or Flat): `2`
->   * for USPS Ground Advantage: `13`
-> - **`EnvelopeTypeID`**: 
->   * for First-Class Letter: `SIZE_10`, `SIZE_6X9`
->   * for First-Class Flat:  `SIZE_6X9`, `SIZE_9X12`
->   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
->   * for Priority Variable Zone Rate: `CUSTOM_BOX`
->   * for USPS Ground Advantage: `CUSTOM_BOX`
-> - **`NoERRInd`**: `True`
-> - **`RestrictedInd`**: `False`
-
-## Including `Certified` Extra Services
-> - **`ShipTypeID`**:
->   * for Priority: `12`
->   * for First-Class (Letter or Flat): `7`
-> - **`EnvelopeTypeID`**: 
->   * for First-Class Letter: `SIZE_10`, `SIZE_6X9`
->   * for First-Class Flat:  `SIZE_6X9`, `SIZE_9X12`
->   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
->   * for Priority Variable Zone Rate: `CUSTOM_BOX`
-> - **`NoERRInd`**: `True`
-> - **`RestrictedInd`**: `False`
-
-## Including `Certified` + `Electronic Return Receipt` Extra Services
-> - **`ShipTypeID`**:
->   * for Priority: `12`
->   * for First-Class (Letter or Flat): `7`
-> - **`EnvelopeTypeID`**: 
->   * for First-Class Letter: `SIZE_10`, `SIZE_6X9`
->   * for First-Class Flat:  `SIZE_6X9`, `SIZE_9X12`
->   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
->   * for Priority Variable Zone Rate: `CUSTOM_BOX`
-> - **`NoERRInd`**: `False`
-> - **`RestrictedInd`**: `False`
-
-## Including `Certified` + `Restricted Delivery Requested` Services
-> - **`ShipTypeID`**:
->   * for Priority: `12`
->   * for First-Class (Letter or Flat): `7`
-> - **`EnvelopeTypeID`**: 
->   * for First-Class Letter: `SIZE_10`, `SIZE_6X9`
->   * for First-Class Flat:  `SIZE_6X9`, `SIZE_9X12`
->   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
->   * for Priority Variable Zone Rate: `CUSTOM_BOX`
-> - **`NoERRInd`**: `True`
-> - **`RestrictedInd`**: `True`
-
-## Including `Certified` + `Restricted Delivery Requested` + `Electronic Return Receipt` Services
-> - **`ShipTypeID`**:
->   * for Priority: `12`
->   * for First-Class (Letter or Flat): `7`
-> - **`EnvelopeTypeID`**: 
->   * for First-Class Letter: `SIZE_10`, `SIZE_6X9`
->   * for First-Class Flat:  `SIZE_6X9`, `SIZE_9X12`
->   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
->   * for Priority Variable Zone Rate: `CUSTOM_BOX`
-> - **`NoERRInd`**: `False`
-> - **`RestrictedInd`**: `True`
-
-## Including `Signature Confirmation` Services
-> - **`ShipTypeID`**:
->   * for Priority: `1`
->   * for USPS Ground Advantage: `13`
-> - **`EnvelopeTypeID`**: 
->   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
->   * for Priority Variable Zone Rate: `CUSTOM_BOX`
->   * for USPS Ground Advantage: `CUSTOM_BOX`
-> - **`NoERRInd`**: `False`
-> - **`RestrictedInd`**: `False`
-
-## Including `Signature Confirmation` + `Restricted Delivery Requested` Services
-> - **`ShipTypeID`**:
->   * for Priority: `1`
->   * for USPS Ground Advantage: `13`
-> - **`EnvelopeTypeID`**: 
->   * for Priority Flat Rates: `SIZE_PRIORITY_FLAT`, `SIZE_PRIORITY_MEDIUM_BOX`, `SIZE_PRIORITY_LARGE_BOX`
->   * for Priority Variable Zone Rate: `CUSTOM_BOX`
->   * for USPS Ground Advantage: `CUSTOM_BOX`
-> - **`NoERRInd`**: `False`
-> - **`RestrictedInd`**: `True`
-
-## USPS Tracking Number
-> * Tracking numbers starting with `92` or `93` indicate an AI code, meaning the mailing payment type is Commercial (Permit or Metered).
-> * Tracking numbers starting with `94` are currently assigned to Online Certified Mail vendors.
-> * The 3 digits following the AI code are called the STC code, which identifies the mail class and extra services.
-
-The tracking number structure for Permit and Metered mailings according to the following STC mappings:
-
-* Plain First-Class Letter & Flat: `000`
-* Plain Priority Mail: `055`
-* Certified First-Class Letter & Flat: `071`
-* Certified First-Class Letter & Flat + Electronic Return Receipt: `148`
-* Certified First-Class Letter & Flat + Restricted Delivery: `149`
-* Certified First-Class Letter & Flat + Electronic Return Receipt + Restricted Delivery: `360`
-* Certified Priority Mail: `026`
-* Certified Priority Mail + Electronic Return Receipt: `028`
-* Certified Priority Mail + Restricted Delivery: `032`
-* Certified Priority Mail + Electronic Return Receipt + Restricted Delivery: `081`
-* Priority Mail + Signature Confirmation: `055`
-* Priority Mail + Signature Confirmation + Electronic Return Receipt: `108`
-* Priority Mail + Signature Confirmation + Restricted Delivery: `983`
-
-</details>
