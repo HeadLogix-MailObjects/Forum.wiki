@@ -28,7 +28,9 @@ Passing `Default` acts as a **passthrough command** to the server. It instructs 
 ### Rules and Important Tips
 ![Mailobjects Request Label Decision Tree](https://github.com/user-attachments/assets/4f120e3f-489b-445c-8241-9c570e40b3ff)
 
-## `mReq` Fields
+
+<details>
+<summary><b>mReq</b> Fields</summary>
 
 | Name Field | Type | Direction |
 | --- | --- | --- |
@@ -47,7 +49,11 @@ Passing `Default` acts as a **passthrough command** to the server. It instructs 
 | `JsonResponseInd` | boolean | Input |
 | `JsonResponse` | string | Output |
 
-## `CMLoadItem` Fields
+</details>
+
+
+<details>
+<summary><b>CMLoadItem</b> Fields</summary>
 
 | Name Field | Type | Direction |
 | --- | --- | --- |
@@ -139,6 +145,8 @@ Passing `Default` acts as a **passthrough command** to the server. It instructs 
 | `OutboundLabelLayoutCode` | int | Input / Output|
 | `ReturnLabelLayoutCode` | int | Input / Output|
 
+</details>
+
 ### USPS Layout Codes (`OutboundLabelLayoutCode` / `ReturnLabelLayoutCode`)
 
 ### Understanding Default Layout Behavior (`Code = 0`)
@@ -179,7 +187,12 @@ If `OutboundLabelLayoutCode = 0` (or `ReturnLabelLayoutCode = 0`), the server ev
 | **10220101** | `Defined_USPS_Form_PS3665_V1` | N/A | USPS Certificate of Mailing (PS Form 3665). |
 | **10220201** | `Defined_USPS_Form_PS3877_V1` | N/A | USPS Firm Mailing Book for Accountable Mail (PS Form 3877). |
 
-# How to Create Different Mailings
+
+<img width="1055" height="1491" alt="image" src="https://github.com/user-attachments/assets/db78e551-d006-4e2e-b969-6b0308998ae4" />
+
+
+<details>
+<summary>How to Create Different Mailings</summary>
 
 ## `No Extra Service` (Plain or Regular)
 > - **`ShipTypeID`**:
@@ -286,3 +299,4 @@ The tracking number structure for Permit and Metered mailings according to the f
 * Priority Mail + Signature Confirmation + Electronic Return Receipt: `108`
 * Priority Mail + Signature Confirmation + Restricted Delivery: `983`
 
+</details>
