@@ -103,3 +103,15 @@ To qualify for commercial permit imprint discounts, the entire mailing must meet
 | **USPS Mailing Definitions** | • **Automation:** Requires DeliveryPoint in IMb barcodes<br>• **Non-Automation:** IMb contains only 9-digit Zipcode<br>• **Full Services:** Requires Unique Serial Numbers in IMb barcodes<br>• **Basic Service:** Uses static Serial Number in IMb barcodes<br>• **Mixed Mailing:** Combination of Basic + Full Services<br>• **Special Note:** A MailPiece can be Non-Automation Presorted (or Non-Presorted) and still qualify for Full Services<br>• **Commingle Mailing:** Combination of different Mailing Owners<br>• **Combined Mailing:** Combination of different Mail Classes (First-Class, Standard/Marketing, Periodical, etc.)<br>• **Consolidated Mailing:** Copalletizing trays or bundles into different pallets |
 
 <img width="450" height="400" alt="image" src="https://github.com/user-attachments/assets/d7d02798-05bd-4a14-a587-6f399b036024" />
+
+---
+
+### 7. **MailObjects Presorting accommodated to USPS Rules**
+
+![Decision Tree](https://github.com/user-attachments/assets/ee3d24e3-5db0-40bb-9de3-fd6b3fe45228)
+
+---
+
+![alt](https://github.com/user-attachments/assets/ab218bd9-df8c-4841-b7dd-6435ebad4651)
+
+
