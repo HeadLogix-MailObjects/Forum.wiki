@@ -13,9 +13,9 @@
 ***
 
 > **TEST** Environment
-* Base Address: https://test.MailObjects.net
+* Base Address: https://stage.headlogix.com
 
 |Product|Version #|URL|Status|
 |:----|:----|:----|:----|
-|Live|V3|https://test.mailobjects.net/LiveV3|Preview|
-|LiveEngine|V3|https://test.mailobjects.net/LiveEngineV3|Preview|
+|Live|V3|https://stage.headlogix.com/LiveV3|Preview|
+|LiveEngine|V3|https://stage.headlogix.com/LiveEngineV3|Preview|
