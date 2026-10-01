@@ -30,7 +30,7 @@ Passing `Default` acts as a **passthrough command** to the server. It instructs 
 
 ---
 
-![How to Create Different Mailings](https://github.com/user-attachments/assets/db78e551-d006-4e2e-b969-6b0308998ae4)
+![How to Create Different Mailings](https://github.com/user-attachments/assets/821a0d50-9222-4855-9746-d798d76785e9)
 
 ---
 
